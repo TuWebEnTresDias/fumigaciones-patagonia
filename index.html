@@ -53,9 +53,18 @@
 @media(max-width:515px){
  .portfolio-card .portfolio-image,.portfolio-plagas .portfolio-image,.portfolio-agua .portfolio-image{height:auto;aspect-ratio:16/9}
 }
+
+.pat-guide{background:#173d2f;color:#fff;padding-block:clamp(58px,8vw,108px)}
+.pat-guide .kicker{color:var(--gold)}.pat-guide .pat-sub{max-width:45ch;color:#e6eee5}
+.pat-needs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.pat-needs a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:25px;background:#234d3b;border:1px solid #658172;border-radius:16px;text-decoration:none}
+.pat-needs a:hover{background:#305e49}.pat-needs span{color:var(--gold);font-weight:800;font-size:.85rem}.pat-needs strong{font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.15}
+.pat-faq{padding-block:clamp(54px,8vw,102px);background:#e8ebde}.pat-faq-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(18px,5vw,72px)}
+.pat-answers{margin:0;display:grid;gap:10px}.pat-answers>div{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:17px 20px}.pat-answers dt{font-weight:850;margin-bottom:5px}.pat-answers dd{margin:0}.portfolio-card{scroll-margin-top:35px}
+@media(max-width:760px){.pat-needs,.pat-faq-layout{grid-template-columns:1fr}.pat-needs a{padding:17px 18px}}
 </style></head><body>
 <a class="skip" href="#contenido">Ir al contenido</a><p class="notice">Vista previa de diseño · no reemplaza el sitio oficial</p>
-<header class="top"><div class="wrap bar"><a class="brand" href="#inicio">Patagonia<small>Fumigaciones</small></a><nav class="nav" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#equipo">Quiénes somos</a><a href="#contacto">Contacto</a></nav></div></header>
+<header class="top"><div class="wrap bar"><a class="brand" href="#inicio">Patagonia<small>Fumigaciones</small></a><nav class="nav" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#antes-de-consultar">Antes de consultar</a><a href="#equipo">Quiénes somos</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="contenido">
 <section class="hero photo-hero" id="inicio" aria-labelledby="titulo">
 <div class="wrap hero-grid"><div><p class="kicker">Puerto Madryn · Chubut</p><h1 id="titulo">Control de plagas<br>en Puerto Madryn</h1><p class="lead">Desinsectación, desinfección y desratización. Contanos qué necesitás resolver y consultá con el equipo.</p><div class="actions"><a class="btn" href="#servicios">Ver servicios</a><a class="btn quiet" href="#contacto">Datos de contacto</a></div></div></div>
@@ -65,29 +74,36 @@
 <h2 id="presentacion">Fumigación y control de plagas en Puerto Madryn</h2>
 <p><span class="badge"><i aria-hidden="true"></i> Atención 24 horas</span></p>
 </div></section>
+<section class="pat-guide" id="orientacion" aria-labelledby="titulo-orientacion"><div class="wrap">
+<p class="kicker">Empezá por lo que necesitás</p><h2 id="titulo-orientacion">Encontrá el servicio para tu caso.</h2><p class="pat-sub">Elegí el problema que querés resolver y conocé qué información conviene compartir al consultar.</p>
+<div class="pat-needs">
+<a href="#serv-plagas"><span>01 · Plagas</span><strong>Veo insectos, roedores u otras señales</strong><span aria-hidden="true">Ver control de plagas ↓</span></a>
+<a href="#serv-agua"><span>02 · Agua</span><strong>Quiero consultar por un tanque o un análisis</strong><span aria-hidden="true">Ver calidad ambiental ↓</span></a>
+<a href="#serv-desinfeccion"><span>03 · Desinfección</span><strong>Necesito desinfectar un espacio o vehículo</strong><span aria-hidden="true">Ver desinfección ↓</span></a>
+</div></div></section>
 <section class="services" id="servicios" aria-labelledby="titulo-servicios"><div class="wrap section">
 
 <header class="section-head"><p class="kicker">Qué hacemos</p><h2 id="titulo-servicios">Servicios</h2><p>Desinsectación, desinfección y desratización, además de servicios de mantenimiento.</p></header>
 <div class="service-portfolio">
 <article class="portfolio-card portfolio-plagas" aria-labelledby="serv-plagas">
 <div class="portfolio-image"><img src="assets/plagas.webp" alt="Especialista trabajando en el perímetro exterior de una propiedad." width="512" height="512" loading="eager" decoding="async"></div>
-<div class="portfolio-copy"><span class="card-number" aria-hidden="true">01</span><h3 id="serv-plagas">Control de plagas</h3><p>Insectos, roedores, palomas y murciélagos.</p><a href="#contacto" aria-label="Consultar por Control de plagas">Consultar <span aria-hidden="true">↗</span></a></div>
+<div class="portfolio-copy"><span class="card-number" aria-hidden="true">01</span><h3 id="serv-plagas">Control de plagas</h3><p>Consultá por insectos, roedores, palomas o murciélagos. Contanos qué señales aparecen, desde cuándo y en qué sector del inmueble; no hace falta que sepas de qué especie se trata.</p><a href="#contacto" aria-label="Consultar por Control de plagas">Consultar <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="portfolio-card portfolio-agua" aria-labelledby="serv-agua">
 <div class="portfolio-image"><img src="assets/agua.webp" alt="Técnico revisando un tanque de agua en una terraza." width="512" height="512" loading="lazy" decoding="async"></div>
-<div class="portfolio-copy"><span class="card-number" aria-hidden="true">02</span><h3 id="serv-agua">Calidad ambiental</h3><p>Limpieza de tanques y análisis de agua.</p><a href="#contacto" aria-label="Consultar por Calidad ambiental">Consultar <span aria-hidden="true">↗</span></a></div>
+<div class="portfolio-copy"><span class="card-number" aria-hidden="true">02</span><h3 id="serv-agua">Calidad ambiental</h3><p>Limpieza de tanques y análisis de agua. Si conocés la capacidad del tanque y cómo se accede, incluí esos datos junto con el tipo de consulta.</p><a href="#contacto" aria-label="Consultar por Calidad ambiental">Consultar <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="portfolio-card portfolio-desinfeccion" aria-labelledby="serv-desinfeccion">
 <div class="portfolio-image"><img src="assets/desinfeccion.webp" alt="Profesional con guantes limpiando una superficie de trabajo." width="512" height="512" loading="lazy" decoding="async"></div>
-<div class="portfolio-copy"><span class="card-number" aria-hidden="true">03</span><h3 id="serv-desinfeccion">Desinfección</h3><p>Consultas por desinfección de espacios y vehículos.</p><a href="#contacto" aria-label="Consultar por Desinfección">Consultar <span aria-hidden="true">↗</span></a></div>
+<div class="portfolio-copy"><span class="card-number" aria-hidden="true">03</span><h3 id="serv-desinfeccion">Desinfección</h3><p>Desinfección de ambientes y vehículos. Para orientar la consulta, indicá qué espacio querés atender, para qué se usa y si hay una fecha prevista.</p><a href="#contacto" aria-label="Consultar por Desinfección">Consultar <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="portfolio-card portfolio-capacitaciones" aria-labelledby="serv-capacitaciones">
 <div class="portfolio-image"><img src="assets/capacitaciones.webp" alt="Técnicos en una capacitación práctica de seguridad laboral." width="512" height="512" loading="lazy" decoding="async"></div>
-<div class="portfolio-copy"><span class="card-number" aria-hidden="true">04</span><h3 id="serv-capacitaciones">Capacitaciones</h3><p>Seguridad laboral e higiene.</p><a href="#contacto" aria-label="Consultar por Capacitaciones">Consultar <span aria-hidden="true">↗</span></a></div>
+<div class="portfolio-copy"><span class="card-number" aria-hidden="true">04</span><h3 id="serv-capacitaciones">Capacitaciones</h3><p>Capacitaciones sobre seguridad laboral e higiene. Indicá el tema que querés trabajar, la actividad del equipo y cuántas personas participarían.</p><a href="#contacto" aria-label="Consultar por Capacitaciones">Consultar <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="portfolio-card portfolio-mantenimiento" aria-labelledby="serv-mantenimiento">
 <div class="portfolio-image"><img src="assets/mantenimiento.webp" alt="Operario realizando mantenimiento de un predio al aire libre." width="512" height="512" loading="lazy" decoding="async"></div>
-<div class="portfolio-copy"><span class="card-number" aria-hidden="true">05</span><h3 id="serv-mantenimiento">Otros servicios</h3><p>Desmalezamiento y trabajos complementarios.</p><a href="#contacto" aria-label="Consultar por Otros servicios">Consultar <span aria-hidden="true">↗</span></a></div>
+<div class="portfolio-copy"><span class="card-number" aria-hidden="true">05</span><h3 id="serv-mantenimiento">Otros servicios</h3><p>Desmalezamiento y trabajos complementarios. Describí el área, su tamaño aproximado y si hay obstáculos o un acceso particular al predio.</p><a href="#contacto" aria-label="Consultar por Otros servicios">Consultar <span aria-hidden="true">↗</span></a></div>
 </article></div>
 <p class="service-disclaimer">Imágenes generadas con fines ilustrativos. No corresponden a trabajos del equipo.</p>
 </div></section>
@@ -96,5 +112,12 @@
 <div class="about-main"><p class="kicker">Quiénes somos</p><h2 id="titulo-equipo">Un equipo de Puerto Madryn</h2><p>Empezamos haciendo fumigación y control de plagas. Con el tiempo incorporamos la limpieza de tanques, el análisis de agua y otros servicios de mantenimiento.</p><p>Hacemos seguimiento de los trabajos y adaptamos cada intervención al problema y al lugar, teniendo en cuenta a las personas, las mascotas y el entorno.</p><a class="btn" href="#contacto">Contactar al equipo</a></div>
 <div class="about-brand"><img src="assets/pf350-300x274.png" width="120" height="110" alt="Logo de Fumigaciones Patagonia" loading="lazy" decoding="async"><p class="about-since"><span>Desde</span><strong>2017</strong></p><p>Puerto Madryn, Chubut</p></div>
 </div></div></section>
+<section class="pat-faq" id="antes-de-consultar" aria-labelledby="titulo-consulta"><div class="wrap pat-faq-layout">
+<div><p class="kicker">Antes de consultar</p><h2 id="titulo-consulta">Qué contarle al equipo.</h2><p>Atención en Puerto Madryn. Estos datos ayudan a explicar el caso desde el primer mensaje.</p><a class="btn" href="#contacto">Ver vías de contacto</a></div>
+<dl class="pat-answers">
+<div><dt>¿Qué datos mando si no sé qué plaga es?</dt><dd>Indicá dónde y cuándo viste las señales. Si ya tenés una foto, podés adjuntarla; no hace falta intentar identificar la especie.</dd></div>
+<div><dt>¿Qué información sirve para consultar por un tanque?</dt><dd>Contá cuántos tanques hay y, si lo sabés, su capacidad y dónde están ubicados. Aclará si buscás una limpieza, un análisis de agua o ambos.</dd></div>
+<div><dt>¿Qué debo tener en cuenta antes de coordinar una visita?</dt><dd>Explicá cómo se usa el lugar y si hay mascotas, alimentos o sectores de acceso restringido. Consultá qué preparación corresponde a tu caso.</dd></div>
+</dl></div></section>
 <section class="stripe" id="contacto"><div class="wrap"><div><p class="kicker">Contacto comercial</p><h2>Hablá con el equipo.</h2></div><div class="actions"><a class="btn" href="https://wa.me/5492804559941" aria-label="Consultar por WhatsApp a Fumigaciones Patagonia">Consultar por WhatsApp</a><a class="btn quiet" href="tel:+542804559941">Llamar</a></div></div></section></main>
 <footer><div class="wrap"><div class="footgrid"><div><h3>Fumigaciones Patagonia</h3><p>Fumigación y control de plagas en Puerto Madryn, Chubut.</p></div><div><h3>Explorá</h3><ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#equipo">Quiénes somos</a></li></ul></div><div><h3>Contacto</h3><ul><li>Paulina Escardó 250, Puerto Madryn</li><li><a href="tel:+542804559941">0280 455-9941</a></li><li><a href="mailto:patagonia.fumigaciones@gmail.com">Correo de contacto</a></li><li><a href="https://patagoniafumigaciones.ar/">Sitio oficial y opiniones</a></li></ul></div></div><div class="footline">Propuesta visual para revisión. El sitio oficial permanece sin cambios.</div></div></footer></body></html>
